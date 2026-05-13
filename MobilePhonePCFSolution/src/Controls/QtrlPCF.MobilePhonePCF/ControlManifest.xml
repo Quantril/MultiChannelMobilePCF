@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<manifest>
+  <control namespace="QtrlPCF" constructor="MobilePhonePCF" version="1.0.0" display-name-key="Mobile Phone Control" description-key="Enterprise mobile phone field with country picker, validation, and action buttons" control-type="standard" api-version="1.3.18">
+    <external-service-usage enabled="false"/>
+    <property name="phoneNumber" display-name-key="Phone Number" description-key="The phone/mobile number field" of-type="SingleLine.Phone" usage="bound" required="true"/>
+    <property name="DefaultCountry" display-name-key="Default Country" description-key="ISO 3166-1 alpha-2 country code (e.g. IN, US, GB)" of-type="SingleLine.Text" usage="input" required="false" default-value="IN"/>
+    <property name="PreferredCountries" display-name-key="Preferred Countries" description-key="Comma-separated ISO codes shown at top of picker (e.g. IN,US,GB,AE,SG)" of-type="SingleLine.Text" usage="input" required="false" default-value="IN,US,GB,AE,SG,AU,CA"/>
+    <property name="AllowedCountries" display-name-key="Allowed Countries" description-key="Comma-separated ISO codes to restrict picker. Leave blank to allow all." of-type="SingleLine.Text" usage="input" required="false" default-value=""/>
+    <property name="EnableCall" display-name-key="Enable Call" description-key="Show Call button in action menu" of-type="TwoOptions" usage="input" required="false" default-value="1"/>
+    <property name="EnableSMS" display-name-key="Enable SMS" description-key="Show SMS button in action menu" of-type="TwoOptions" usage="input" required="false" default-value="1"/>
+    <property name="EnableWhatsApp" display-name-key="Enable WhatsApp" description-key="Show WhatsApp button in action menu" of-type="TwoOptions" usage="input" required="false" default-value="1"/>
+    <property name="EnableTeams" display-name-key="Enable Teams" description-key="Show Teams button in action menu" of-type="TwoOptions" usage="input" required="false" default-value="1"/>
+    <property name="EnableCopy" display-name-key="Enable Copy" description-key="Show Copy Number button in action menu" of-type="TwoOptions" usage="input" required="false" default-value="1"/>
+    <property name="EnableContactSearch" display-name-key="Enable Contact Search" description-key="Show Find Contact button in action menu" of-type="TwoOptions" usage="input" required="false" default-value="0"/>
+    <property name="PopupRadius" display-name-key="Popup Radius (px)" description-key="Radius of the semicircle action menu in pixels" of-type="Whole.None" usage="input" required="false" default-value="80"/>
+    <property name="AnimationDuration" display-name-key="Animation Duration (ms)" description-key="Duration of action menu open/close animation in milliseconds" of-type="Whole.None" usage="input" required="false" default-value="250"/>
+    <property name="IconSize" display-name-key="Icon Size (px)" description-key="Size of action button icons in pixels" of-type="Whole.None" usage="input" required="false" default-value="36"/>
+    <property name="EnableTelemetry" display-name-key="Enable Telemetry" description-key="Track action button usage (Call, SMS, WhatsApp, etc.)" of-type="TwoOptions" usage="input" required="false" default-value="0"/>
+    <resources>
+      <code path="bundle.js" order="1"/>
+    </resources>
+    <feature-usage/>
+    <built-by name="pac" version="1.51.1"/>
+  </control>
+</manifest>

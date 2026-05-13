@@ -1,0 +1,25 @@
+{
+  "env": {
+    "browser": true,
+    "es2017": true
+  },
+  "parser": "@typescript-eslint/parser",
+  "parserOptions": {
+    "ecmaVersion": 2017,
+    "sourceType": "module",
+    "ecmaFeatures": {
+      "jsx": true
+    }
+  },
+  "plugins": ["@typescript-eslint"],
+  "rules": {
+    "no-unused-vars": "off",
+    "@typescript-eslint/no-unused-vars": "warn",
+    "no-undef": "off"
+  },
+  "ignorePatterns": [
+    "node_modules/",
+    "out/",
+    "**/generated/**"
+  ]
+}

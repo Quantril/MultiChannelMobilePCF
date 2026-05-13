@@ -1,0 +1,45 @@
+{
+  "name": "mobile-phone-pcf",
+  "version": "1.0.0",
+  "description": "Enterprise PCF control for Dynamics 365 / Model-Driven Apps — country flag picker, phone validation, and one-tap actions: Call, SMS, WhatsApp, Teams, Copy.",
+  "author": "Quantril",
+  "license": "MIT",
+  "keywords": [
+    "pcf",
+    "powerapps-component-framework",
+    "dynamics365",
+    "model-driven-app",
+    "phone",
+    "mobile",
+    "whatsapp",
+    "teams",
+    "country-picker",
+    "libphonenumber"
+  ],
+  "scripts": {
+    "build": "pcf-scripts build",
+    "clean": "pcf-scripts clean",
+    "rebuild": "pcf-scripts rebuild",
+    "start": "pcf-scripts start watch",
+    "refreshTypes": "pcf-scripts refreshTypes",
+    "lint": "pcf-scripts lint"
+  },
+  "dependencies": {
+    "@fluentui/react": "^8.123.4",
+    "libphonenumber-js": "^1.11.4",
+    "react": "^16.14.0",
+    "react-dom": "^16.14.0"
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "@types/powerapps-component-framework": "^1.3.12",
+    "@types/react": "^16.14.0",
+    "@types/react-dom": "^16.9.0",
+    "@typescript-eslint/eslint-plugin": "^8.59.3",
+    "@typescript-eslint/parser": "^8.59.3",
+    "eslint": "^8.57.0",
+    "pcf-scripts": "^1",
+    "pcf-start": "^1",
+    "typescript": "^5.0.0"
+  }
+}

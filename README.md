@@ -30,9 +30,9 @@
 
 > **Replace the placeholders below with actual screenshots before publishing.**
 
-| Web — Edit mode | Web — Action menu | Mobile |
+| Web — Edit mode | Web — Action menu | Country Selection |
 |---|---|---|
-| _(add screenshot)_ | _(add screenshot)_ | _(add screenshot)_ |
+| ![alt text](image.png)| ![alt text](image-1.png) | ![alt text](image-2.png) |
 
 ---
 
@@ -58,7 +58,7 @@ No additional licences are required beyond standard Dynamics 365 access.
 
 3. Go to **Solutions** → **Import solution**.
 
-   ![Solutions > Import](docs/img/install-01-import.png)
+   ![Solutions > Import](![alt text](image-3.png))
 
 4. Click **Browse** and select `MobilePhonePCF_Managed.zip`.
 
